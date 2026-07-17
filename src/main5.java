@@ -1,0 +1,22 @@
+public class main5 {
+
+    static class Student {
+        String name;
+        int age;
+
+        Student(String name, int age) {
+            this.name = name;
+            this.age = age;
+        }
+
+        void display() {
+            System.out.println(name);
+            System.out.println(age);
+        }
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student("Aslam", 20);
+        s.display();
+    }
+}
